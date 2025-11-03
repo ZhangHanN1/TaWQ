@@ -1,5 +1,5 @@
 # TaWQ
-The official implementation of TaWQ
+The official implementation of Temporal-adaptive Weight Quantization (TaWQ)
 
 ## Requirements
 
